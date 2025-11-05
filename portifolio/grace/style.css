@@ -1,0 +1,127 @@
+/* ===== General Page Setup ===== */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+  background-color: #f5f7fa;
+  color: #333;
+}
+
+/* ===== Header ===== */
+header {
+  background-color: #007bff;
+  color: #fff;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 1.5rem;
+  letter-spacing: 1px;
+}
+
+/* ===== Profile Section ===== */
+.profile {
+  text-align: center;
+  padding: 30px 20px;
+  background-color: #fff;
+  margin: 20px auto;
+  max-width: 400px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.profile-img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.profile h2 {
+  margin-top: 15px;
+  color: #333;
+}
+
+.profile h3 {
+  color: #777;
+  margin: 5px 0 15px;
+}
+
+.profile p {
+  color: #555;
+  font-size: 0.95rem;
+  margin-bottom: 20px;
+}
+
+.btn {
+  background-color: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background-color: #0056b3;
+}
+
+/* ===== About Section ===== */
+.about {
+  background-color: #fff;
+  margin: 20px auto;
+  max-width: 600px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.about h2 {
+  color: #007bff;
+}
+
+.about p {
+  color: #555;
+  line-height: 1.6;
+}
+
+/* ===== Skills Section ===== */
+.skills {
+  background-color: #fff;
+  margin: 20px auto;
+  max-width: 600px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.skills h2 {
+  color: #007bff;
+}
+
+.skills ul {
+  list-style: none;
+  padding: 0;
+}
+
+.skills li {
+  background-color: #e9f2ff;
+  color: #007bff;
+  padding: 10px;
+  margin: 8px 0;
+  border-radius: 8px;
+  text-align: center;
+}
+
+/* ===== Footer ===== */
+footer {
+  text-align: center;
+  background-color: #007bff;
+  color: #fff;
+  padding: 20px 0;
+  margin-top: 30px;
+}
+
+.copy {
+  font-size: 0.9rem;
+  margin-top: 10px;
+}
